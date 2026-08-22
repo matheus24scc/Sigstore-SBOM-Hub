@@ -1,0 +1,2 @@
+[console_scripts]
+Sigstore-SBOM-Hub = sigstore_sbom_hub.cli:main
